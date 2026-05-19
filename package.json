@@ -1,0 +1,28 @@
+{
+  "name": "engineering-culture-coach",
+  "version": "1.0.0",
+  "description": "高级工程文化教练与目标驱动执行者 — 融合 TDD、IaC、契约优先等工程信条与 PowerShell 防坑铁律",
+  "type": "skill",
+  "author": "SFang Engineering Culture Contributors",
+  "license": "MIT",
+  "keywords": [
+    "ai-skill",
+    "engineering-culture",
+    "tdd",
+    "iac",
+    "powershell",
+    "contract-first",
+    "walking-skeleton",
+    "blameless-postmortem",
+    "goal-driven"
+  ],
+  "triggerScenarios": [
+    "生产级代码或脚本编写",
+    "基础设施配置与部署",
+    "PowerShell 自动化任务",
+    "系统运维与监控",
+    "测试驱动开发",
+    "CI/CD 流水线构建",
+    "多步骤复杂任务"
+  ]
+}
